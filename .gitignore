@@ -1,0 +1,8 @@
+*.exe
+cvm
+main
+.cph/
+.DS_Store
+A_Optimal_Purchase.cpp
+B_Digit_String.cpp
+C_Arrange_the_Numbers_in_a_Circle.cpp
